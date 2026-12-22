@@ -1,0 +1,17 @@
+:root { --ink:#14243b; --paper:#eef2f6; --card:#fff; --blue:#2346a0; --risk:#b3261e; --warn:#9a6200; --ok:#1d6b45; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 "Segoe UI", system-ui, sans-serif; }
+header { padding:16px 24px; background:var(--ink); color:#fff; }
+main { max-width:680px; margin:auto; padding:24px 16px; }
+h1 { font:700 2rem/1.2 Georgia, serif; }
+h2 { font-size:1.05rem; margin-top:28px; }
+form, #result { background:var(--card); padding:20px; border-top:4px solid var(--blue); }
+label { display:block; margin-bottom:14px; font-weight:600; }
+input, textarea { width:100%; margin-top:4px; padding:10px; border:1px solid #aab6c6; font:inherit; font-weight:400; }
+button { padding:12px 20px; border:0; background:var(--blue); color:#fff; font:600 1rem inherit; cursor:pointer; }
+button:disabled { opacity:.6; }
+#result { margin-top:24px; }
+#stamp { display:inline-block; padding:10px 22px; border:4px double currentColor; border-radius:8px; transform:rotate(-3deg); text-align:center; }
+#stamp b { display:block; font:700 2.6rem Georgia, serif; }
+#stamp.high { color:var(--risk); } #stamp.mid { color:var(--warn); } #stamp.low { color:var(--ok); }
+.note { font-size:.9rem; border-left:3px solid var(--blue); padding-left:12px; }

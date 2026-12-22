@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrustHire – Job scam checker</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header><strong>TrustHire</strong></header>
+  <main>
+    <h1>Check the job offer before you reply</h1>
+    <form id="form">
+      <label>Job message or offer letter text
+        <textarea name="text" rows="9" required minlength="30"></textarea></label>
+      <label>Company name <input name="company"></label>
+      <label>Recruiter email <input name="email" type="email"></label>
+      <label>Company website <input name="website" placeholder="example.com"></label>
+      <button>Check this offer</button>
+      <p id="status" role="status"></p>
+    </form>
+
+    <section id="result" hidden>
+      <div id="stamp"><b id="score"></b><span id="verdict"></span></div>
+      <p id="summary"></p>
+      <h2>Warning signs</h2><ul id="flags"></ul>
+      <h2>Domain checks</h2><ul id="checks"></ul>
+      <h2>What to do next</h2><ul id="advice"></ul>
+      <p class="note">A low score does not prove the job is real. Confirm on the company's official careers page and never pay to get hired. In India, report cyber fraud at cybercrime.gov.in or call 1930.</p>
+    </section>
+
+    <h2>Recent checks</h2><ul id="history"></ul>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
